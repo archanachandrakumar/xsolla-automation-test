@@ -1,4 +1,4 @@
-# 🚀 Xsolla - Automation Framework
+# 🚀 Test Automation Framework
 
 ## 📌 Overview
 
